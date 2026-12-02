@@ -68,16 +68,16 @@
  ```text
 ┌────────────────────────────────────────────────────────────┐
 │                                                            │
-│   SUBJECT       : MOHAMMAD M. BAKHSHIAN                    │      [01] SOFTWARE ENGINEERING
-│   CODENAME      : GREY SKY                                 │           └── Architecture / Algorithms / Problem Solving
-│   JAPANESE      : 灰色の空                                  │      [02] COMPUTER VISION
-│   CLASS         : SOFTWARE ENGINEERING STUDENT             │           └── Image Processing / OpenCV / Visual Computing
-│   LOCATION      : TEHRAN, IRAN                             │      [03] EMBEDDED SYSTEMS
-│                                                            │           └── Arduino / Hardware Interaction
-│   PRIMARY MODE  : BUILD / EXPLORE / IMPROVE                │      [04] APPLICATION DEVELOPMENT
-│   INTERESTS     : SOFTWARE / SYSTEMS / CREATIVE TECH       │           └── Django / Flutter / Cross-platform Applications
-│                                                            │      [05] GAME DEVELOPMENT
-│   DIRECTIVE     : TURN CURIOSITY INTO SOMETHING REAL       │           └── Unity / Interactive Experiences
+│   SUBJECT       : MOHAMMAD M. BAKHSHIAN                    │
+│   CODENAME      : GREY SKY                                 |
+│   JAPANESE      : 灰色の空                                  │
+│   CLASS         : SOFTWARE ENGINEERING STUDENT             │
+│   LOCATION      : TEHRAN, IRAN                             │    
+│                                                            │
+│   PRIMARY MODE  : BUILD / EXPLORE / IMPROVE                │    
+│   INTERESTS     : SOFTWARE / SYSTEMS / CREATIVE TECH       │           
+│                                                            │      
+│   DIRECTIVE     : TURN CURIOSITY INTO SOMETHING REAL       │           
 │                                                            │
 └────────────────────────────────────────────────────────────┘
 ```
