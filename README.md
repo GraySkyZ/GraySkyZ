@@ -68,7 +68,19 @@
 
 </div>
 
-<h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫</h2>
+
+<br>
+<br>
+
+<details align="center">  
+  <summary>
+      <samp>
+        <b>More Info</b>
+      </samp>
+  </summary>
+  
+  
+  <h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫</h2>
 
 <div align="center">
   <sub>THE NUMBERS BEHIND THE CODE.</sub>
@@ -85,16 +97,6 @@
 
   
 </div>
-<br>
-<br>
-
-<details align="center">  
-  <summary>
-      <samp>
-        <b>More Info</b>
-      </samp>
-  </summary>
-  
 <br>
 
 ##
