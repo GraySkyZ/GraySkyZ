@@ -51,6 +51,7 @@
 <div align="center">
   <sub>THE NUMBERS BEHIND THE CODE.</sub>
   <br><br>
+  <br><br>
 
   <img
     width="75%"
