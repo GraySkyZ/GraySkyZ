@@ -49,21 +49,22 @@
 
 <div align="center">
 
- Informaion:
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   SUBJECT       : MOHAMMAD M. BAKHSHIAN                       │
-│   CODENAME      : GREY SKY                                    │
-│   JAPANESE      : 灰色の空                                    │
-│   CLASS         : SOFTWARE ENGINEERING STUDENT                │
-│   LOCATION      : TEHRAN, IRAN                                │
-│                                                              │
-│   PRIMARY MODE  : BUILD / EXPLORE / IMPROVE                   │
-│   INTERESTS     : SOFTWARE / SYSTEMS / CREATIVE TECH          │
-│                                                              │
-│   DIRECTIVE     : TURN CURIOSITY INTO SOMETHING REAL          │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
+ ```text
+┌────────────────────────────────────────────────────────────┐
+│                                                            │
+│   SUBJECT       : MOHAMMAD M. BAKHSHIAN                    │
+│   CODENAME      : GREY SKY                                 │
+│   JAPANESE      : 灰色の空                                  │
+│   CLASS         : SOFTWARE ENGINEERING STUDENT             │
+│   LOCATION      : TEHRAN, IRAN                             │
+│                                                            │
+│   PRIMARY MODE  : BUILD / EXPLORE / IMPROVE                │
+│   INTERESTS     : SOFTWARE / SYSTEMS / CREATIVE TECH       │
+│                                                            │
+│   DIRECTIVE     : TURN CURIOSITY INTO SOMETHING REAL       │
+│                                                            │
+└────────────────────────────────────────────────────────────┘
+```
 
 
 </div>
