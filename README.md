@@ -46,7 +46,7 @@
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Dart-Dark.svg">
   
 </div>
-<h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫💥🫯💮♾️</h2>
+<h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫</h2>
 
 <div align="center">
   <sub>THE NUMBERS BEHIND THE CODE.</sub>
