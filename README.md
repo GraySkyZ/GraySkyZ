@@ -93,12 +93,3 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-007ab9?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/mohammad-m-bakhshian-128861398/)
 </div>
 
-
-<br>
-
-</details>
-Beta
-AI can make mistakes, so double-check it.
-0 / 0
-used queries
-1
