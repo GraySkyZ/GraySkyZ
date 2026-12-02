@@ -48,7 +48,21 @@
 </div>
 
 <div align="center">
- <h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫</h2>
+ <h2 align="center" id="telemetry"> 
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   SUBJECT       : MOHAMMAD M. BAKHSHIAN                      │
+│   CODENAME      : GREY SKY                                   │
+│   JAPANESE      : 灰色の空                                    │
+│   CLASS         : SOFTWARE ENGINEERING STUDENT               │
+│   LOCATION      : TEHRAN, IRAN                               │
+│                                                              │
+│   PRIMARY MODE  : BUILD / EXPLORE / IMPROVE                  │
+│   INTERESTS     : SOFTWARE / SYSTEMS / CREATIVE TECH         │
+│                                                              │
+│   DIRECTIVE     : TURN CURIOSITY INTO SOMETHING REAL         │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘</h2>
 ```text
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
