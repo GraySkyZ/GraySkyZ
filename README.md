@@ -61,11 +61,7 @@
 
   <br><br>
 
-  <img
-    width="90%"
-    src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6"
-    alt="GitHub profile trophies"
-  />
+  
 </div>
 <br>
 <br>
