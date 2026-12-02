@@ -48,7 +48,7 @@
 </div>
 
 <div align="center">
-
+ <h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫</h2>
 ```text
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
