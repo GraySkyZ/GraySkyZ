@@ -45,22 +45,6 @@
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Flutter-Dark.svg">
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Dart-Dark.svg">
   
-
-<br>
-<br>
-
-<details align="center">  
-  <summary>
-      <samp>
-        <b>More Info</b>
-      </samp>
-  </summary>
-  
-<br>
-
-##
-
-<br>
 </div>
 <h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫</h2>
 
@@ -79,6 +63,22 @@
 
   
 </div>
+<br>
+<br>
+
+<details align="center">  
+  <summary>
+      <samp>
+        <b>🌐Social Media🌐</b>
+      </samp>
+  </summary>
+  
+<br>
+
+##
+
+<br>
+
 <div align="center">
   <samp>
     <b>
@@ -97,3 +97,8 @@
 <br>
 
 </details>
+Beta
+AI can make mistakes, so double-check it.
+0 / 0
+used queries
+1
