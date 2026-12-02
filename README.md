@@ -53,19 +53,6 @@
   <br><br>
 
   <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=4CF731&icon_color=4CF731&text_color=C9D1D9&rank_icon=github"
-    alt="GitHub statistics"
-  />
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=4CF731&text_color=C9D1D9"
-    alt="Most used programming languages"
-  />
-
-  <br><br>
-
-  <img
     width="75%"
     src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=4CF731&fire=4CF731&currStreakLabel=4CF731&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"
     alt="GitHub streak statistics"
