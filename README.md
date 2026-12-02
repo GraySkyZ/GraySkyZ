@@ -47,9 +47,20 @@
   
 </div>
 
+
+<br>
+<br>
+
+<details align="center">  
+  <summary>
+      <samp>
+        <b>More Info</b>
+      </samp>
+  </summary>
+  
 <!-- ===================== IDENTITY ===================== -->
 
-<h2 align="center" id="identity">01 // IDENTITY PROTOCOL</h2>
+<h2 align="center" id="identity">INFORMATION</h2>
 
 <div align="center">
 
@@ -71,17 +82,6 @@
 ```
 
 </div>
-
-<br>
-<br>
-
-<details align="center">  
-  <summary>
-      <samp>
-        <b>More Info</b>
-      </samp>
-  </summary>
-  
   
   <h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫</h2>
 
