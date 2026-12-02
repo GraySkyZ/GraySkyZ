@@ -93,16 +93,7 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-007ab9?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/mohammad-m-bakhshian-128861398/)
 </div>
 
-<div align="center">
-  <p align="center">
-      <samp>
-        ♡ <a href="">rentry</a> ⊹
-        <a href="">linktr.ee</a> ⊹
-        <a href="">carrd.co</a> ⊹
-        <a href="">notion</a> ♡
-      </samp>
-  </p>
-</div>
+
 <br>
 
 </details>
