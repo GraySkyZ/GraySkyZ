@@ -49,7 +49,7 @@
 
 <div align="center">
 
-``` Informaion:
+ Informaion:
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
 │   SUBJECT       : MOHAMMAD M. BAKHSHIAN                       │
@@ -64,7 +64,7 @@
 │   DIRECTIVE     : TURN CURIOSITY INTO SOMETHING REAL          │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
-```
+
 
 </div>
 
