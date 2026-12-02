@@ -69,7 +69,7 @@
 <details align="center">  
   <summary>
       <samp>
-        <b>More Info</b>
+        <b>🌐Social Media🌐</b>
       </samp>
   </summary>
   
@@ -102,9 +102,6 @@
         <a href="">notion</a> ♡
       </samp>
   </p>
-</div>
-<div align="center">
-  <img width="44%" src="https://github.com/GraySkyZ/GraySkyZ/blob/main/Error404.svg">
 </div>
 <br>
 
