@@ -46,6 +46,28 @@
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Dart-Dark.svg">
   
 </div>
+
+<div align="center">
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   SUBJECT       : MOHAMMAD M. BAKHSHIAN                       │
+│   CODENAME      : GREY SKY                                    │
+│   JAPANESE      : 灰色の空                                    │
+│   CLASS         : SOFTWARE ENGINEERING STUDENT                │
+│   LOCATION      : TEHRAN, IRAN                                │
+│                                                              │
+│   PRIMARY MODE  : BUILD / EXPLORE / IMPROVE                   │
+│   INTERESTS     : SOFTWARE / SYSTEMS / CREATIVE TECH          │
+│                                                              │
+│   DIRECTIVE     : TURN CURIOSITY INTO SOMETHING REAL          │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
 <h2 align="center" id="telemetry"> 💫LIVE TELEMETRY💫</h2>
 
 <div align="center">
@@ -69,7 +91,7 @@
 <details align="center">  
   <summary>
       <samp>
-        <b>🌐Social Media🌐</b>
+        <b>More Info</b>
       </samp>
   </summary>
   
